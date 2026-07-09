@@ -1,0 +1,17 @@
+{
+  "name": "SSC CGL Exam Master",
+  "short_name": "CGL Master",
+  "description": "Offline study platform for the SSC CGL 2026 examination.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#1f6feb",
+  "icons": [
+    {
+      "src": "assets/images/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
